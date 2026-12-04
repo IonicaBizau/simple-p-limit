@@ -6,7 +6,6 @@ You can see below the API reference of this module.
 A simple implementation of concurent promises with a limit.
 
 #### Params
-
 - **Number** `concurrency`: How many functions returning a promise should run in parallel.
 
 #### Return
